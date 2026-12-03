@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "fairy",
-    "description": "An eye that watches you: lids lower while the model streams, plus drag and 5 palettes"
+    "description": "An eye that watches you: lids lower while the model streams, with a settings card, three bubble skins and five states.",
+    "detail": "docs/DETAIL.md"
   }
 }

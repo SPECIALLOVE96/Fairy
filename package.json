@@ -1,23 +1,26 @@
 {
   "name": "dsh-pet-fairy",
-  "version": "0.4.1",
+  "version": "0.5.3-test.0",
   "description": "DSH 桌宠 fairy：一只会看你的眼睛 — 随模型输出垂眼皮、扫描、花屏，可拖动、5 套配色",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
     ".": "./lib/index.js",
-    "./client": "./lib/client.js",
+    "./client": "./lib/client.v5.js",
     "./package.json": "./package.json",
     "./cordis.patch.yml": "./cordis.patch.yml",
-    "./locale/*.json": "./locale/*.json"
+    "./locale/*.json": "./locale/*.json",
+    "./docs/*.md": "./docs/*.md"
   },
   "files": [
+    "lib/client.v5.js",
     "lib/client.js",
     "lib/index.js",
     "locale",
     "cordis.patch.yml",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "docs"
   ],
   "keywords": [
     "dsh",

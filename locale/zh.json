@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "fairy",
-    "description": "一只会看你的眼睛：随模型输出垂眼皮、扫描、花屏，可拖动、5 套配色"
+    "description": "一只会看你的眼睛：模型输出时垂眼皮、扫光、花屏；带设置卡片、三种气泡皮肤、五种状态。",
+    "detail": "docs/DETAIL.md"
   }
 }
